@@ -1,0 +1,7 @@
+.git
+tests/
+*.db
+*.log
+.DS_Store
+go_final_project/
+vendor/
